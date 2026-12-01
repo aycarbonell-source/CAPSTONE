@@ -1,0 +1,117 @@
+<html>
+<head>
+    <title>Himig Rosena</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("csr.png") center/cover no-repeat fixed;
+        }
+
+        h1, h2 {
+            color: rgb(190, 82, 136);
+            text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8);
+        }
+
+        h1 {
+            font-size: 37px;
+            font-family: 'Courier New', monospace;
+            margin-top: 40px;
+        }
+
+        .menu {
+            background-color: #F4DEDA;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 8.5px;
+            transform: translateY(20px);
+            gap: 50px;
+        }
+
+        .menu a {
+            background-color: #EFBABC;
+            color: #fcf7d9;
+            padding: 20px;
+            width: 90px;
+            height: 2px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .menu a:hover {
+            background-color: #fcf7d9;
+            color: #DEA7AA;
+        }
+
+        .venue-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .venue-buttons button {
+            background-color: #EFBABC;
+            color: #fcf7d9;
+            border: 2px solid #fcf7d9;
+            padding: 12px 18px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .venue-buttons button:hover {
+            background-color: #fcf7d9;
+            color: #DEA7AA;
+        }
+
+        iframe {
+            border: 4px solid #F4DEDA;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <center>
+        <h1>PLACES HIMIG PERFORMED</h1>
+        <h2>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</h2>
+
+        <iframe id="googlemap" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61782.22541809199!2d120.96656016824025!3d14.576891341913921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c85612911b61%3A0x8e2122171e081c01!2sColegio%20de%20Santa%20Rosa%20-%20Makati!5e0!3m2!1sen!2sph!4v1796032509964!5m2!1sen!2sph" width="450" height="310"></iframe>
+
+        <br><br>
+
+        <div class="venue-buttons">
+            <button onclick="changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.7127530503503!2d120.98333607485915!3d14.558411985922932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cbd78bc61a1f%3A0xe64c095203e22155!2sCultural%20Center%20of%20the%20Philippines!5e0!3m2!1sen!2sph!4v1796032094467!5m2!1sen!2sph', 'ccp.jpg')">Cultural Center of the Philippines</button>
+
+            <button onclick="changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.9207108492997!2d120.98068187485846!3d14.546526685933385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cbe0c7783679%3A0x49480787cf52f4a4!2sSenate%20of%20the%20Philippines!5e0!3m2!1sen!2sph!4v1796032562713!5m2!1sen!2sph', 'senate.jpg')">Senate of the Philippines</button>
+
+            <button onclick="changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.390124177601!2d121.01529337469034!3d14.576832254759019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c900720f4921%3A0x8e9ca17357bcc1fb!2sCircuit%20makati!5e0!3m2!1sen!2sph!4v1796032721174!5m2!1sen!2sph', 'circuit.jpg')">Circuit Makati</button>
+
+            <button onclick="changeMap('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.6264297804273!2d121.05396377485827!3d14.563342785918453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c860ad20d9e9%3A0xeeb71061020f655a!2sUniversity%20of%20Makati!5e0!3m2!1sen!2sph!4v1796032871789!5m2!1sen!2sph', 'umak.jpg')">University of Makati</button>
+        </div>
+    </center>
+
+    <script>
+        function changeMap(mapLink, imageLink) {
+            document.getElementById('googlemap').src = mapLink;
+            document.body.style.backgroundImage = "url('" + imageLink + "')";
+        }
+    </script>
+
+</body>
+</html>
